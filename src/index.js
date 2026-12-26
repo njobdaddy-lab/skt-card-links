@@ -5,7 +5,7 @@ const CARDS = [
   ["신한카드", "신한 T라이트 카드", "T라이트", "https://www.shinhancard.com/pconts/html/card/apply/credit/1196330_2207.html"],
   ["신한카드", "신한 파인애플 카드", "T라이트", "https://www.shinhancard.com/pconts/html/card/apply/credit/1195357_2207.html"],
   ["KB국민카드", "국민 T라이트카드", "T라이트", "https://m.kbcard.com/CRD/DVIEW/MCAMCXHIACRC0002?mainCC=b&allianceCode=01506"],
-  ["롯데카드", "롯데 T라이트카드", "T라이트", "https://m.lottecard.co.kr/spa/card/cards/credit/catalog/card-detail?vtCdKndC=P14443-A14443"],
+  ["롯데카드", "롯데 T라이트카드", "T라이트 · 기기값 할인", "https://m.lottecard.co.kr/xfront/card/card-detail/?vtCdKndC=P15909-A15909"],
   ["우리카드", "우리 T라이트카드", "T라이트", "https://m.wooricard.com/dcmw/yh1/crd/crd01/M1CRD101S02.do?recomNo=103749"],
   ["삼성카드", "삼성 T라이트카드", "T라이트", "https://www.samsungcard.com/home/card/cardinfo/PGHPPCCCardCardinfoDetails001?code=AAP1613"],
   ["현대카드", "현대 T라이트카드", "T라이트", "https://www.hyundaicard.com/cpc/cr/CPCCR0201_01.hc?cardwcd=MSKTE3#cardDetailHash"],
