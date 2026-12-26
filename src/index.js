@@ -10,7 +10,8 @@ const CARDS = [
   ["삼성카드", "삼성 T라이트카드", "T라이트", "https://www.samsungcard.com/home/card/cardinfo/PGHPPCCCardCardinfoDetails001?code=AAP1613"],
   ["현대카드", "현대 T라이트카드", "T라이트", "https://www.hyundaicard.com/cpc/cr/CPCCR0201_01.hc?cardwcd=MSKTE3#cardDetailHash"],
   ["현대카드", "현대 요금할인 카드", "요금할인", "https://www.hyundaicard.com/cpc/cr/CPCCR0201_01.hc?cardWcd=MSKTE3TP#cardDetailHash"],
-  ["삼성카드", "삼성 요금할인 카드", "요금할인", "https://www.samsungcard.com/home/card/cardinfo/PGHPPCCCardCardinfoDetails001?code=AAP1752"]
+  ["삼성카드", "삼성 요금할인 카드", "요금할인", "https://www.samsungcard.com/home/card/cardinfo/PGHPPCCCardCardinfoDetails001?code=AAP1752"],
+  ["롯데카드", "롯데 요금할인 카드", "요금할인", "https://m.lottecard.co.kr/xfront/card/card-detail/?bId=107346&vtCdKndC=P15927-A15927"]
 ];
 
 export default {
